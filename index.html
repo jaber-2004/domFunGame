@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game</title>
+    <!-- Google fonts start  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google fonts end  -->
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="bg-amber-200">
+    <!-- Game One Start  -->
+    <div
+      class="max-w-[700px] mx-auto bg-white py-[50px] mt-[40px] mb-[40px] text-center rounded-3xl"
+      id="fast"
+    >
+      <div class="">
+        <h3
+          class="text-[48px] font-bold text-[#000000] fontFamily"
+          id="fastHeading"
+        >
+          Wanna Play game?
+        </h3>
+      </div>
+      <div class="py-[20px]">
+        <input
+          class="border-1 border-[#D9D9D9] rounded-[50px] py-[20px] px-[50px] outline-0"
+          id="fastInput"
+          type="text"
+          placeholder="What is your name"
+        />
+      </div>
+      <div class="">
+        <button
+          class="py-[15px] px-[25px] bg-[#7041D3] text-white text-[32px] font-bold fontFamily rounded-[50px] cursor-pointer"
+          id="fastBtn"
+        >
+          Start Game
+        </button>
+      </div>
+      <div class="pt-[20px]">
+        <h3
+          class="bg-red-600 py-3 px-[80px] text-[48px] font-bold text-white fontFamily inline-block"
+          id="fastErrorMsg"
+          hidden
+        >
+          Name Is Missing
+        </h3>
+      </div>
+    </div>
+    <!-- Game One End  -->
+
+    <!-- Game Two Start  -->
+    <div
+      class="max-w-[700px] mx-auto bg-white py-[50px] mt-[40px] text-center rounded-3xl"
+      id="second"
+      hidden
+    >
+      <div class="">
+        <h3
+          class="text-[48px] font-bold text-[#000000] fontFamily"
+          id="secondHeading"
+        >
+          Player - 1
+        </h3>
+      </div>
+      <div class="py-[20px]">
+        <input
+          class="border-1 border-[#D9D9D9] rounded-[50px] py-[20px] px-[50px] outline-0"
+          id="secondInput"
+          type="number"
+          placeholder="Give a number"
+        />
+      </div>
+      <div class="">
+        <button
+          class="py-[15px] px-[25px] bg-[#7041D3] text-white text-[32px] font-bold fontFamily rounded-[50px] cursor-pointer"
+          id="secondBtn"
+        >
+          Let’s Play
+        </button>
+      </div>
+      <div class="pt-[20px]">
+        <h3
+          class="bg-red-600 py-3 px-[80px] text-[48px] font-bold text-white fontFamily inline-block"
+          id="secondErrorMsg"
+          hidden
+        >
+          Please give a number
+        </h3>
+      </div>
+    </div>
+    <!-- Game Two End  -->
+
+    <!-- Game Three Start  -->
+    <div
+      class="max-w-[700px] mx-auto bg-white py-[50px] mt-[40px] text-center rounded-3xl"
+      id="third"
+      hidden
+    >
+      <div class="">
+        <h3
+          class="text-[48px] font-bold text-[#000000] fontFamily"
+          id="thirdHeading"
+        >
+          Player - 2 Name
+        </h3>
+      </div>
+      <div class="py-[20px]">
+        <input
+          class="border-1 border-[#D9D9D9] rounded-[50px] py-[20px] px-[50px] outline-0"
+          id="thirdInput"
+          type="text"
+          placeholder="What is your name"
+        />
+      </div>
+      <div class="">
+        <button
+          class="py-[15px] px-[25px] bg-[#7041D3] text-white text-[32px] font-bold fontFamily rounded-[50px] cursor-pointer"
+          id="thirdBtn"
+        >
+          Start Game
+        </button>
+      </div>
+      <div class="pt-[20px]">
+        <h3
+          class="bg-red-600 py-3 px-[80px] text-[48px] font-bold text-white fontFamily inline-block"
+          id="thirdErrorMsg"
+          hidden
+        >
+          Name Is Missing
+        </h3>
+      </div>
+    </div>
+    <!-- Game Three End  -->
+
+    <!-- Game Four Start  -->
+    <div
+      class="max-w-[700px] mx-auto bg-white py-[50px] mt-[40px] text-center rounded-3xl"
+      id="fourth"
+      hidden
+    >
+      <div class="">
+        <h3
+          class="text-[48px] font-bold text-[#000000] fontFamily"
+          id="fourthHeading"
+        >
+          Player - 2
+        </h3>
+      </div>
+      <div class="py-[20px]">
+        <input
+          class="border-1 border-[#D9D9D9] rounded-[50px] py-[20px] px-[50px] outline-0"
+          id="fourthInput"
+          type="number"
+          placeholder="Guess a number"
+        />
+      </div>
+      <div class="">
+        <button
+          class="py-[15px] px-[25px] bg-[#7041D3] text-white text-[32px] font-bold fontFamily rounded-[50px] cursor-pointer"
+          id="fourthBtn"
+        >
+          Guess
+        </button>
+      </div>
+      <div class="pt-[20px]">
+        <h3
+          class="bg-red-600 py-3 px-[80px] text-[48px] font-bold text-white fontFamily inline-block"
+          id="fourthErrorMsg"
+          hidden
+        >
+          The number no match
+        </h3>
+      </div>
+    </div>
+    <!-- Game Four End  -->
+
+    <!-- Game Over Start  -->
+    <div
+      class="max-w-[700px] mx-auto bg-white py-[50px] mt-[40px] mb-[40px] text-center rounded-3xl"
+      id="gameOver"
+      hidden
+    >
+      <div>
+        <h3
+          class="text-[48px] font-bold text-green-500 fontFamily"
+          id="gamecntOver"
+        >
+          PlAYER TWO WINNER
+        </h3>
+      </div>
+    </div>
+    <!-- Game Over End  -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
